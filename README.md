@@ -1,10 +1,12 @@
-# Whatsapp-Banner
-The tool Named "Whatsapp Lock Mini Tool " is designed for Cyber Crimes [Red Team] You can use this tool on termux/linux Support 24/7 ,Made for Educational Purpose ,If you do any illegal activity with this script we are not responsible
+# WhatsApp Banner
 
+An older Python script previously published as **WhatsApp Lock Mini Tool**. The original description claimed it could interfere with account access. Those claims have not been verified.
 
-## one works on linux
-* `sudo apt update && upgrade`
-* `sudo apt install git python3`
-* `git clone https://github.com/Cyberboysatyam/Whatsapp-Banner`
-* `cd Whatsapp-Banner`
-* `python3 banner.py`
+> [!WARNING]
+> The script contains encoded content that makes its behavior difficult to inspect. Do not run it or share login details, verification codes or account data with it.
+
+## Account safety
+
+If you're trying to regain access to an account, use the recovery options in WhatsApp or visit the [WhatsApp Help Center](https://faq.whatsapp.com/). This is an independent project.
+
+The original project dates to September 2023. Its source history is preserved for reference.
